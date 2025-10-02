@@ -1,0 +1,3 @@
+/home/user/fla-project/project-2023/211220051-蔺书正/build/CMakeFiles/turing.dir
+/home/user/fla-project/project-2023/211220051-蔺书正/build/CMakeFiles/edit_cache.dir
+/home/user/fla-project/project-2023/211220051-蔺书正/build/CMakeFiles/rebuild_cache.dir
